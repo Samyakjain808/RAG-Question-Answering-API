@@ -1,0 +1,19 @@
+The Quantum Nexus Project: 2026 Status Report
+
+Overview
+The Quantum Nexus Project is an ambitious initiative by Apex Technologies to build the world's first hybrid quantum-classical computing cluster. The project aims to reduce complex molecular simulation times from years to a matter of minutes.
+
+Timeline and Milestones
+The project was officially launched on January 15, 2024. By mid-2025, the team successfully developed the Q-Core processor, which features 128 logical qubits with an error rate of 0.001%. 
+The next major milestone is the integration of the classical supercomputer array with the Q-Core, scheduled for Q3 2026.
+
+Budget and Funding
+Initial funding for the Quantum Nexus Project was secured through a combination of venture capital and government grants, totaling $450 million. Most recently, another $100 million was allocated specifically for cooling infrastructure, as the Q-Core must be maintained at 15 millikelvin.
+
+Key Personnel
+- Dr. Elena Rostova: Lead Quantum Architect. She is responsible for the overall design of the Q-Core matrix.
+- Marcus Chen: Director of Operations. He manages the supply chain and hardware procurement for the project.
+- Dr. Sarah Jenkins: Head of Cryogenics. She ensures the extreme cooling requirements are met consistently.
+
+Challenges
+The most significant challenge currently facing the project is 'quantum decoherence due to cosmic radiation'. To mitigate this, a new shielding protocol using synthesized lead-bismuth alloys will be installed around the central quantum chamber.
